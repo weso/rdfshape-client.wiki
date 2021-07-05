@@ -10,7 +10,7 @@
     * **RDFSHAPE_HOST** [optional]: Location where this client will look for the RDFShape API. Defaults to our current deployment at [`https://api.rdfshape.weso.es`](https://api.rdfshape.weso.es).
 
 ## Environment variables
-Notice the file `env.sh` in the project's root folder. It is a _manual_ fix that is executed on container environments to pretend to have environment variables in client-side code. It picks all environment variables in the container, strips the string `REACT_APP_` from their name if necessary and replaces them in the client's code, as long as those variables are defined in [EnvironmentConfig.js](https://github.com/weso/rdfshape-client/blob/master/src/EnvironmentConfig.js).
+Notice the file [`env.sh`](https://github.com/weso/rdfshape-client/blob/master/env.sh) in the project's root folder. It is a _manual_ fix that is executed on container environments to pretend to have environment variables in client-side code. It picks all environment variables in the container, strips the string `REACT_APP_` from their name if necessary and replaces them in the client's code, as long as those variables are defined in [EnvironmentConfig.js](https://github.com/weso/rdfshape-client/blob/master/src/EnvironmentConfig.js).
 
 ## Supported tags
 - _:stable_: Stable build updated manually.
